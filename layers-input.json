@@ -27,8 +27,8 @@
   },
   "collections": [
     {
-      "collection_id": "wdpa",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-wdpa/wdpa/stac-collection.json",
+      "collection_id": "wdpa/wdpa",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-wdpa/wdpa/collection.json",
       "assets": [
         {
           "id": "wdpa-pmtiles",
@@ -47,8 +47,8 @@
       ]
     },
     {
-      "collection_id": "wetlands-ramsar",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-wetlands/ramsar/stac-collection.json",
+      "collection_id": "wetlands/ramsar",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-wetlands/ramsar/collection.json",
       "assets": [
         {
           "id": "ramsar-pmtiles",
@@ -65,8 +65,8 @@
       ]
     },
     {
-      "collection_id": "wetlands-glwd-v2",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-wetlands/glwd/stac-collection.json",
+      "collection_id": "wetlands/glwd",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-wetlands/glwd/collection.json",
       "assets": [
         {
           "id": "glwd-main-class-cog",
@@ -76,8 +76,8 @@
       ]
     },
     {
-      "collection_id": "irrecoverable-carbon",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-carbon/stac-collection.json",
+      "collection_id": "carbon",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-carbon/collection.json",
       "assets": [
         {
           "id": "v2-vulnerable-2024-cog",
@@ -88,8 +88,8 @@
       ]
     },
     {
-      "collection_id": "iucn-richness-2025",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-iucn/stac-collection.json",
+      "collection_id": "iucn",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-iucn/collection.json",
       "assets": [
         {
           "id": "combined-sr-cog",
@@ -124,8 +124,8 @@
       ]
     },
     {
-      "collection_id": "ncp-biodiversity-indicators",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-ncp/biodiversity-indicators/stac-collection.json",
+      "collection_id": "ncp/biodiversity-indicators",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-ncp/biodiversity-indicators/collection.json",
       "assets": [
         {
           "id": "ncp-biod-nathab-cog",
@@ -138,8 +138,8 @@
       ]
     },
     {
-      "collection_id": "hydrobasins-v1c",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-hydrobasins/stac-collection.json",
+      "collection_id": "hydrobasins",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-hydrobasins/collection.json",
       "assets": [
         {
           "id": "unified-pmtiles",
@@ -155,8 +155,8 @@
       ]
     },
     {
-      "collection_id": "wwf-ecoregions-2017",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-ecoregion/wwf-ecoregions-2017/stac-collection.json",
+      "collection_id": "ecoregion/wwf-ecoregions-2017",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-ecoregion/wwf-ecoregions-2017/collection.json",
       "assets": [
         {
           "id": "ecoregion-pmtiles",
@@ -172,18 +172,18 @@
       ]
     },
     {
-      "collection_id": "gbif-derived",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-gbif/stac-collection.json",
+      "collection_id": "gbif",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-gbif/collection.json",
       "assets": []
     },
     {
-      "collection_id": "inaturalist-ranges",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-inat/stac-collection.json",
+      "collection_id": "inat",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-inat/collection.json",
       "assets": []
     },
     {
-      "collection_id": "overture-divisions-countries-2026-02-18",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-overturemaps/2026-02-18.0/countries/stac-collection.json",
+      "collection_id": "overturemaps/2026-02-18.0/countries",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-overturemaps/2026-02-18.0/countries/collection.json",
       "group": {
         "name": "Administrative Boundaries",
         "collapsed": true
@@ -197,8 +197,8 @@
       ]
     },
     {
-      "collection_id": "overture-divisions-regions-2026-02-18",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-overturemaps/2026-02-18.0/regions/stac-collection.json",
+      "collection_id": "overturemaps/2026-02-18.0/regions",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-overturemaps/2026-02-18.0/regions/collection.json",
       "group": {
         "name": "Administrative Boundaries",
         "collapsed": true
@@ -212,8 +212,8 @@
       ]
     },
     {
-      "collection_id": "overture-divisions-counties-2026-02-18",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-overturemaps/2026-02-18.0/counties/stac-collection.json",
+      "collection_id": "overturemaps/2026-02-18.0/counties",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-overturemaps/2026-02-18.0/counties/collection.json",
       "group": {
         "name": "Administrative Boundaries",
         "collapsed": true
@@ -227,20 +227,20 @@
       ]
     },
     {
-      "collection_id": "mobi-species-richness-all",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-mobi/mobi-species-richness-all/stac-collection.json",
+      "collection_id": "mobi/mobi-species-richness-all",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-mobi/mobi-species-richness-all/collection.json",
       "assets": []
     }
   ],
   "plugins": [
     {
-      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/mcp.js",
+      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/mcp.js",
       "options": {
         "url": "https://duckdb-mcp.nrp-nautilus.io/mcp",
         "prompt": "geospatial-analyst"
       }
     },
-    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/hex.js"
+    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/hex.js"
   ],
   "export": true
 }
